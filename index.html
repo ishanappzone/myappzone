@@ -110,8 +110,8 @@ h1 span{display:block;color:var(--red);text-shadow:0 0 34px rgba(255,31,45,.6)}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:36px 0 26px;background:rgba(0,0,0,.35)}
 .fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
 footer h4{margin:0 0 8px}footer a,footer p{display:block;color:var(--mut);margin:0;padding:3px 0}footer a:hover{color:#fff}
-.cp{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 @media(max-width:700px){.fg{grid-template-columns:1fr}}
+.cp{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 /* modal */
 .mod{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
 .mod.open{display:flex}
@@ -246,14 +246,14 @@ var APPS=[
  {slug:'bangla-namota',name:'বাংলা নামতা',cat:'Education',tag:'Learning',short:'Bangla multiplication tables from 1 to 20.',
   long:'বাংলা নামতা helps you learn multiplication tables from 1 to 20 in Bengali. Learn, remember and move ahead.',
   feats:['Tables from 1 to 20','Bengali numerals','Simple, kid-friendly design'],
-  file:'apk/_BanglarNamota_20451985.apk',img:'images/namota.webp',kind:'Android APK',size:'31.9 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#2f8cff'},
+  file:'https://drive.google.com/uc?export=download&id=1Jveedyku1U-v9tsNdKu9C9XbyWApofyM',img:'images/namota.webp',kind:'Android APK',size:'31.9 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#2f8cff'},
  {slug:'ishan-quiz-mystery',name:'ISHAN Quiz Mystery',cat:'Games',tag:'Quiz',short:'Android quiz game by Ishan Mohonto.',
   long:'ISHAN Quiz Mystery is an Android quiz game. Download the APK and install it on your Android device.',
-  file:'apk/_ISHANQuizMystery_20452134.apk',img:'images/quiz.webp',kind:'Android APK',size:'31.7 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#a855f7'},
+  file:'https://drive.google.com/uc?export=download&id=1lqxlspuB8S-ZbHvYN9lNMa4XQ1xNX0ww',img:'images/quiz.webp',kind:'Android APK',size:'31.7 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#a855f7'},
  {slug:'street-dash-3d',name:'Street Dash 3D',cat:'Games',tag:'Arcade',short:'3D endless runner: dodge trains, grab coins, unlock runners.',
   long:'Street Dash 3D is an endless runner set in a dusk city. Change lanes, jump and slide past trains and barriers, collect coins and gems, and unlock runners with special abilities.',
   feats:['Five runners with unique abilities','Rocket Jump Shoes bought with gems','Best distance saved on your device'],
-  file:'apk/_ISHANStreetDash3D_20454155.apk',img:'images/street.webp',kind:'Android APK',size:'32.0 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#ffb020'}
+  file:'https://drive.google.com/uc?export=download&id=1x8UHHz1xFsWCZYuFCabGNNZqGifHhEye',img:'images/street.webp',kind:'Android APK',size:'32.0 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#ffb020'}
 ];
 var $=function(s){return document.querySelector(s);},$$=function(s){return document.querySelectorAll(s);};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -264,7 +264,7 @@ function byslug(s){return APPS.filter(function(a){return a.slug===s;})[0];}
 /* file status: true = found, false = missing, undefined = not checked (opened from disk) */
 var FS={};
 function dl(a){
- if(FS[a.file]===false)return '<div class="up">'+ic('<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>')+'<span>File not uploaded yet. Upload it to <code>'+esc(a.file)+'</code> in your site folder.</span></div>';
+ if(FS[a.file]===false && a.file.indexOf('https://')!==0)return '<div class="up">'+ic('<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>')+'<span>File not uploaded yet. Upload it to <code>'+esc(a.file)+'</code> in your site folder.</span></div>';
  return '<a class="dl" href="'+esc(a.file)+'" download>'+ic(DL)+'Download '+(a.kind==='Android APK'?'APK':'')+'</a>';
 }
 function card(a){
@@ -284,12 +284,8 @@ function init(){
  [['#f2',1],['#f3',0],['#f4',2]].forEach(function(p){$(p[0]).innerHTML=icon(APPS[p[1]]);});
  $('#yr').textContent=new Date().getFullYear();
  render();
- /* Check that each file exists on the server (http/https only). */
- if(location.protocol.indexOf('http')===0){
-  var n=APPS.length;
-  APPS.forEach(function(a){fetch(a.file,{method:'HEAD'}).then(function(r){FS[a.file]=r.ok;}).catch(function(){FS[a.file]=false;}).then(function(){if(--n===0)render();});});
- }
 }
+
 /* modal */
 var mod=$('#mod'),mb=$('#mb'),lastF=null;
 function openApp(s){
