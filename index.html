@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISHAN GAMES – Android Apps &amp; Games Download Platform</title>
+<meta name="description" content="ISHAN GAMES: download বাংলা নামতা, ISHAN Quiz Mystery and Street Dash 3D.">
+<meta name="theme-color" content="#07030a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307030a'/%3E%3Cpath d='M9 6l17 10L9 26z' fill='%23ff1f2d'/%3E%3C/svg%3E">
+<style>
+:root{--red:#ff1f2d;--red2:#c8001a;--bg:#07030a;--line:rgba(255,255,255,.14);--mut:#b9b1b6;--panel:rgba(22,7,11,.78);
+--f:system-ui,-apple-system,"Segoe UI","Noto Sans Bengali",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f);color:#fff;background:var(--bg);overflow-x:hidden;line-height:1.5;
+background-image:radial-gradient(900px 600px at 105% 0,rgba(255,20,40,.38),transparent 62%),radial-gradient(700px 500px at -10% 45%,rgba(255,20,40,.22),transparent 65%),radial-gradient(800px 500px at 105% 100%,rgba(255,20,40,.3),transparent 65%)}
+a{color:inherit;text-decoration:none}svg{display:block}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:10px}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{width:min(1560px,100% - 48px);margin:0 auto}
+/* header */
+.hdr{position:sticky;top:12px;z-index:60;margin:14px auto 0;display:flex;align-items:center;gap:18px;padding:12px 22px;border:1px solid var(--line);border-radius:28px;background:rgba(10,4,8,.82);backdrop-filter:blur(12px)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:46px;height:46px;filter:drop-shadow(0 0 10px rgba(255,31,45,.7))}
+.logo b{display:block;font-size:26px;line-height:1;font-weight:800;letter-spacing:-.01em}.logo b em{font-style:normal;color:var(--red)}
+.logo small{font-size:12px;color:#ddd}
+nav{display:flex;align-items:center;gap:6px;margin-left:auto;flex:1;justify-content:flex-end}
+.nl{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:700;font-size:15px;border:0;background:none;color:#fff;cursor:pointer;font-family:inherit;white-space:nowrap}
+.nl:hover{background:rgba(255,255,255,.08)}
+.nl.on{background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 22px rgba(255,31,45,.55)}
+.dd{position:relative}.dd .menu{position:absolute;top:110%;left:0;min-width:180px;background:#14070b;border:1px solid var(--line);border-radius:16px;padding:6px;display:none}
+.dd.open .menu{display:block}.menu button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;border-radius:10px;background:none;color:#fff;font:inherit;font-weight:600;cursor:pointer}.menu button:hover{background:rgba(255,31,45,.25)}
+.srch{display:flex;align-items:center;gap:8px;width:290px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);color:#cfc7cc}
+.srch input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font:inherit;padding:12px 0}
+.srch input::placeholder{color:#a79fa4}
+.cta{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 22px rgba(255,31,45,.5);border:0;color:#fff;cursor:pointer;font-family:inherit;font-size:15px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;place-items:center;cursor:pointer}
+@media(max-width:1180px){
+ .burger{display:grid}
+ nav{position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;align-items:stretch;background:rgba(14,5,9,.97);border:1px solid var(--line);border-radius:22px;padding:12px;display:none;gap:4px}
+ nav.open{display:flex}.srch{width:100%}.dd .menu{position:static;display:block;background:none;border:0;padding:0 0 0 14px}
+ .dd>.nl{display:none}.cta{justify-content:center}
+}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:660px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;border:1px solid rgba(255,31,45,.7);background:rgba(255,31,45,.1);box-shadow:0 0 22px rgba(255,31,45,.25);font-weight:600;font-size:15px}
+.badge .ic{color:var(--red);fill:var(--red)}
+h1{margin:22px 0 18px;font-size:clamp(44px,7.4vw,98px);line-height:1;font-weight:800;letter-spacing:-.035em}
+h1 span{display:block;color:var(--red);text-shadow:0 0 34px rgba(255,31,45,.6)}
+.sub{font-size:clamp(17px,2vw,28px);color:#d7d0d4;max-width:640px;margin:0 0 34px;line-height:1.3}
+.btns{display:flex;gap:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:20px 38px;border-radius:999px;font-weight:700;font-size:20px;border:1px solid transparent;cursor:pointer;font-family:inherit;color:#fff}
+.btn.r{background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 34px rgba(255,31,45,.55)}
+.btn.o{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.03)}
+.btn:hover{filter:brightness(1.12)}
+.stats{display:flex;gap:0;margin-top:44px;flex-wrap:wrap}
+.st{display:flex;align-items:center;gap:14px;padding:0 30px;border-left:1px solid rgba(255,31,45,.55)}
+.st:first-child{padding-left:0;border:0}
+.st .ic{width:36px;height:36px;color:var(--red)}
+.st b{display:block;font-size:24px;line-height:1.1}.st span{color:#cfc7cc;font-size:15px}
+/* phone visual */
+.vis{position:relative;height:660px;align-self:end}
+.glow{position:absolute;left:50%;bottom:-60px;width:620px;height:190px;transform:translateX(-50%);border-radius:50%;border:2px solid rgba(255,60,70,.7);box-shadow:0 0 50px rgba(255,31,45,.8),inset 0 0 50px rgba(255,31,45,.6);background:radial-gradient(closest-side,rgba(255,31,45,.5),transparent)}
+.glow.b{width:760px;height:240px;border-color:rgba(255,60,70,.3);bottom:-90px}
+.phone{position:absolute;left:50%;top:70px;width:330px;height:640px;margin-left:-150px;border-radius:50px;padding:9px;background:linear-gradient(145deg,#8e8c93,#2a2a30 40%,#6c6a70);box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 60px rgba(255,31,45,.35);transform:perspective(1400px) rotateY(-14deg) rotateX(4deg) rotateZ(8deg)}
+.scr{height:100%;border-radius:42px;overflow:hidden;background:linear-gradient(180deg,#120508,#050204);padding:18px 16px;position:relative}
+.scr:before{content:"";position:absolute;left:50%;top:8px;width:84px;height:22px;border-radius:99px;background:#000;transform:translateX(-50%)}
+.pt{display:flex;justify-content:space-between;align-items:center;margin-top:24px;font-weight:800;font-size:15px}.pt em{font-style:normal;color:var(--red)}
+.pc{margin-top:14px;border-radius:18px;padding:16px;background:linear-gradient(135deg,#4b0a14,#18050a);border:1px solid rgba(255,60,70,.3);display:flex;justify-content:space-between;align-items:center;font-style:italic}
+.pc b{display:block;font-size:22px;line-height:1.1}.pc small{font-size:10px;color:#cbb}
+.pc i{display:inline-block;margin-top:10px;font-style:normal;font-size:11px;font-weight:700;padding:6px 12px;border-radius:99px;background:var(--red)}
+.ph{display:flex;justify-content:space-between;margin:16px 0 8px;font-weight:800;font-size:14px}.ph em{font-style:normal;color:var(--red);font-size:11px}
+.pa{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:11px;font-weight:700}
+.pa img{width:58px;height:58px;margin:0 auto 4px;border-radius:14px}.pa small{display:block;font-weight:400;color:#bbb;font-size:9px}
+.pk{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.pk div{border-radius:14px;background:rgba(255,255,255,.07);border:1px solid var(--line);padding:12px 6px;text-align:center;font-size:11px}.pk .ic{margin:0 auto 4px;color:var(--red)}
+.fl{position:absolute;border-radius:24px;box-shadow:0 20px 40px rgba(0,0,0,.6),0 0 30px rgba(255,31,45,.35);overflow:hidden}
+.fl img{width:100%;height:100%;object-fit:cover}
+.fl.t1{left:2%;top:10%;width:130px;height:130px;background:#f4f2f5;display:grid;place-items:center;transform:rotate(-14deg)}
+.fl.t1 .ic{width:60px;height:60px;color:var(--red);stroke-width:2.4}
+.fl.t2{right:2%;top:14%;width:118px;height:118px;transform:rotate(10deg)}
+.fl.t3{left:-2%;top:44%;width:108px;height:108px;transform:rotate(-12deg)}
+.fl.t4{right:3%;top:56%;width:116px;height:116px;transform:rotate(8deg)}
+/* panels */
+.panel{border:1px solid var(--line);border-radius:36px;background:var(--panel);padding:30px 34px}
+.ph2{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.ph2 h2{margin:0;display:flex;align-items:center;gap:12px;font-size:clamp(26px,3vw,36px);font-weight:800}.ph2 h2 em{font-style:normal;color:var(--red)}
+.ph2 h2 .ic{width:38px;height:38px;color:var(--red);fill:var(--red)}
+.va{color:var(--red);font-weight:700;display:inline-flex;gap:8px;align-items:center;background:none;border:0;font:inherit;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.ac{display:flex;gap:18px;padding:20px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.ac:hover{border-color:rgba(255,31,45,.6);box-shadow:0 0 30px rgba(255,31,45,.15)}
+.ac .ico{width:104px;height:104px;flex:none;cursor:pointer}
+.ac h3{margin:0;font-size:20px;line-height:1.2}.ac h3 button{all:unset;cursor:pointer}.ac h3 button:hover{color:var(--red)}
+.ac p{margin:4px 0 8px;color:var(--mut);font-size:14px;line-height:1.35}
+.ac .m{display:flex;gap:10px;align-items:center;font-size:13px;color:#ddd;margin-bottom:10px;flex-wrap:wrap}
+.tg{padding:2px 10px;border-radius:99px;background:rgba(255,31,45,.18);border:1px solid rgba(255,31,45,.5);font-size:12px;font-weight:700}
+.dl{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:999px;font-weight:700;font-size:14px;background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 20px rgba(255,31,45,.45)}
+.dl:hover{filter:brightness(1.15)}
+.up{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border-radius:12px;border:1px dashed rgba(255,120,130,.8);background:rgba(255,31,45,.08);font-size:13px;color:#ffd4d8}
+.up .ic{width:18px;height:18px;margin-top:1px}.up code{word-break:break-all;color:#fff}
+.sec{padding:56px 0 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:9px 20px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.chip[aria-pressed=true]{background:linear-gradient(180deg,#ff2a3a,#c8001a);border-color:transparent;box-shadow:0 0 18px rgba(255,31,45,.5)}
+.empty{padding:26px;color:var(--mut);border:1px dashed var(--line);border-radius:16px;grid-column:1/-1}
+.about{max-width:900px}
+.about p{color:#d7d0d4;font-size:17px;margin:0}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding:36px 0 26px;background:rgba(0,0,0,.35)}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:28px}
+footer h4{margin:0 0 8px}footer a,footer p{display:block;color:var(--mut);margin:0;padding:3px 0}footer a:hover{color:#fff}
+.cp{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:700px){.fg{grid-template-columns:1fr}}
+/* modal */
+.mod{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
+.mod.open{display:flex}
+.mb{position:relative;width:min(640px,100%);max-height:90vh;overflow:auto;background:#14070b;border:1px solid rgba(255,31,45,.5);box-shadow:0 0 60px rgba(255,31,45,.3);border-radius:28px;padding:28px}
+.mb .x{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;display:grid;place-items:center}
+.mh{display:flex;gap:18px;align-items:center;margin-bottom:16px;padding-right:44px}.mh img{width:96px;height:96px;border-radius:22%}.mh h2{margin:0 0 6px;font-size:28px;line-height:1.15}
+.mb p{color:#d7d0d4}.mb ul{color:#d7d0d4;padding-left:20px}
+.mb dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:16px 0}.mb dt{color:var(--mut)}.mb dd{margin:0;font-weight:600;word-break:break-all}
+.mrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pl{border:1px solid rgba(255,255,255,.3);padding:9px 20px;border-radius:99px;font-weight:700;font-size:14px;display:inline-flex;gap:8px;align-items:center}
+#top{position:fixed;right:18px;bottom:18px;z-index:70;width:48px;height:48px;border-radius:50%;border:0;color:#fff;background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 22px rgba(255,31,45,.6);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
+#top.s{opacity:1;pointer-events:auto}
+/* responsive hero */
+@media(max-width:1100px){.hero .w{grid-template-columns:1fr;min-height:0;padding-top:34px}.vis{height:560px;margin-top:20px}}
+@media(max-width:560px){
+ .w{width:calc(100% - 24px)}.hdr{padding:10px 14px}.btn{padding:16px 26px;font-size:17px}.st{padding:0 16px}.st .ic{width:28px;height:28px}.st b{font-size:19px}
+ .vis{height:470px}.phone{transform:perspective(1400px) rotateY(-14deg) rotateX(4deg) rotateZ(8deg) scale(.72);transform-origin:50% 0;top:30px}
+ .fl.t1{width:90px;height:90px}.fl.t2,.fl.t4{width:84px;height:84px}.fl.t3{width:78px;height:78px}.glow{width:380px}.glow.b{width:460px}
+ .panel{padding:20px 16px;border-radius:26px}.ac{flex-direction:row}.ac .ico{width:76px;height:76px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+img{display:block;max-width:100%}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 75%)}
+.ac{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));transition:transform .25s,border-color .25s,box-shadow .25s}
+.ac:hover{transform:translateY(-5px);border-color:var(--g,#ff1f2d);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 34px color-mix(in srgb,var(--g,#ff1f2d) 35%,transparent)}
+.ac .ico{border-radius:22%;overflow:hidden;background:#000;box-shadow:0 14px 30px rgba(0,0,0,.55),0 0 30px color-mix(in srgb,var(--g,#ff1f2d) 45%,transparent);transition:transform .25s}
+.ac:hover .ico{transform:scale(1.05) rotate(-2deg)}
+.ac h3{font-size:21px;letter-spacing:-.01em}
+.dl{transition:transform .2s,box-shadow .2s}.dl:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(255,31,45,.75)}
+.fl{background:#000;animation:fl 6s ease-in-out infinite}.fl.t1{background:#f4f2f5}
+.fl.t2{animation-delay:-1.5s}.fl.t3{animation-delay:-3s}.fl.t4{animation-delay:-4.5s}
+@keyframes fl{50%{translate:0 -12px}}
+.panel{box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.stp{padding:22px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.stp i{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;margin-bottom:14px;background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 24px rgba(255,31,45,.45)}
+.stp h3{margin:0 0 6px;font-size:19px}.stp p{margin:0;color:var(--mut);font-size:15px}
+.ct{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}
+.ct p{margin:6px 0 0;color:#d7d0d4;max-width:520px}
+.mail{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:17px;background:linear-gradient(180deg,#ff2a3a,#c8001a);box-shadow:0 0 30px rgba(255,31,45,.5);word-break:break-all}
+.mail:hover{filter:brightness(1.12)}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}}
+.logo b{white-space:nowrap}.srch{width:240px}.hero .badge{margin-top:18px}
+.ac .ico img{width:100%;height:100%;object-fit:cover}
+@media(min-width:1181px) and (max-width:1400px){.hdr{gap:12px;padding:12px 16px}.nl{padding:10px 11px;font-size:14px;gap:6px}.srch{width:160px;padding:0 12px}.cta{padding:11px 16px;font-size:14px}.logo small{display:none}.logo b{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="w"><header class="hdr">
+ <a class="logo" href="#home" aria-label="ISHAN GAMES home"><svg viewBox="0 0 48 48"><path d="M8 6l30 14-9 4 9 4L8 42z" fill="#ff1f2d"/><path d="M8 6l16 8-10 4z" fill="#ff6a74"/></svg><span><b>ISHAN <em>GAMES</em></b><small>Download • Explore • Enjoy</small></span></a>
+ <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <nav id="nav" aria-label="Main">
+  <a class="nl on" href="#home"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>Home</a>
+  <a class="nl" href="#apps"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>All Apps</a>
+  <div class="dd" id="dd"><button class="nl" id="ddBtn" aria-haspopup="true" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Categories<svg class="ic" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M6 9l6 6 6-6"/></svg></button>
+   <div class="menu"><button data-cat="Games">Games</button><button data-cat="Education">Education</button></div></div>
+  <a class="nl" href="#about"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>About</a>
+  <a class="nl" href="#contact"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Contact</a>
+  <label class="srch"><input id="q" type="search" placeholder="Search apps..." aria-label="Search apps" autocomplete="off"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></label>
+  <a class="cta" href="#apps"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Downloads</a>
+ </nav>
+</header></div>
+
+<main>
+<section class="hero" id="home"><div class="w">
+ <div>
+  <span class="badge"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Top Android Apps Platform</span>
+  <h1>Discover. Download.<span>Experience.</span></h1>
+  <p class="sub">Explore our collection of powerful apps and games made to make your digital life better.</p>
+  <div class="btns"><a class="btn r" href="#featured"><svg class="ic" viewBox="0 0 24 24" style="width:26px;height:26px"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Download Now<svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a><a class="btn o" href="#apps"><svg class="ic" viewBox="0 0 24 24" style="fill:#fff;width:26px;height:26px"><path d="M7 4l13 8-13 8z"/></svg>Explore Apps</a></div>
+  <div class="stats" id="stats"></div>
+ </div>
+ <div class="vis" aria-hidden="true">
+  <div class="glow b"></div><div class="glow"></div>
+  <div class="phone"><div class="scr">
+   <div class="pt"><span>ISHAN <em>GAMES</em></span><svg class="ic" viewBox="0 0 24 24" style="width:18px"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+   <div class="pc"><div><b>Best Apps<br>For You</b><small>Explore • Download • Enjoy</small><br><i>Get Started</i></div>
+    <svg viewBox="0 0 80 90" width="84" height="94"><g fill="#ff1f2d"><path d="M10 38a30 30 0 0160 0z"/><rect x="10" y="42" width="60" height="34" rx="10"/><rect x="0" y="42" width="8" height="26" rx="4"/><rect x="72" y="42" width="8" height="26" rx="4"/><rect x="22" y="72" width="10" height="16" rx="5"/><rect x="48" y="72" width="10" height="16" rx="5"/></g><g stroke="#ff1f2d" stroke-width="3" stroke-linecap="round"><path d="M22 10l6 10M58 10l-6 10"/></g><circle cx="29" cy="28" r="3.5" fill="#12050a"/><circle cx="51" cy="28" r="3.5" fill="#12050a"/></svg></div>
+   <div class="ph"><span>Featured Apps</span><em>See All</em></div>
+   <div class="pa" id="phoneApps"></div>
+   <div class="ph"><span>Top Categories</span><em>See All</em></div>
+   <div class="pk"><div><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18 14h.01"/></svg>Games</div><div><svg class="ic" viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 21V5"/></svg>Education</div></div>
+  </div></div>
+  <div class="fl t1"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg></div>
+  <div class="fl t2" id="f2"></div><div class="fl t3" id="f3"></div><div class="fl t4" id="f4"></div>
+ </div>
+</div></section>
+
+<section class="w" id="featured"><div class="panel">
+ <div class="ph2"><h2><svg class="ic" viewBox="0 0 24 24"><path d="M12 2l3 7 7.5.6-5.7 4.9 1.8 7.4L12 18l-6.6 3.9 1.8-7.4L1.5 9.6 9 9z"/></svg>Featured <em>Apps</em></h2><a class="va" href="#apps">View All Apps<svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></a></div>
+ <div class="cards" id="featCards"></div>
+</div></section>
+
+<section class="w sec" id="apps"><div class="panel">
+ <div class="ph2"><h2><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>All <em>Apps</em></h2>
+  <div class="chips" role="group" aria-label="Filter by category"><button class="chip" data-f="All" aria-pressed="true">All</button><button class="chip" data-f="Games" aria-pressed="false">Games</button><button class="chip" data-f="Education" aria-pressed="false">Education</button></div></div>
+ <div class="cards" id="allCards"></div>
+</div></section>
+
+<section class="w sec" id="about"><div class="panel about">
+ <div><h2 style="margin:0 0 10px;font-size:clamp(26px,3vw,36px)">About <span style="color:var(--red)">ISHAN GAMES</span></h2><p>ISHAN GAMES is a download platform for Android apps and games made by Ishan Mohonto. Every download button points to a real APK file hosted on this site. If a file is missing, you will see an upload notice instead of a broken link.</p></div>
+</div></section>
+</main>
+
+<section class="w sec" id="install"><div class="panel">
+ <div class="ph2"><h2><svg class="ic" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>How to <em>install</em></h2></div>
+ <div class="steps">
+  <div class="stp"><i><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg></i><h3>Download the APK</h3><p>Tap Download on any app above. Your phone needs Android 8.0 or higher.</p></div>
+  <div class="stp"><i><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i><h3>Allow the install</h3><p>If asked, allow your browser to install unknown apps in Settings.</p></div>
+  <div class="stp"><i><svg class="ic" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></i><h3>Open and install</h3><p>Open the downloaded file, tap Install, then launch the app.</p></div>
+ </div>
+</div></section>
+
+<section class="w sec" id="contact"><div class="panel ct">
+ <div><h2 style="margin:0;font-size:clamp(26px,3vw,36px)">Contact <span style="color:var(--red)">us</span></h2><p>Questions, bugs or feedback about an app? Send an email and I will get back to you.</p></div>
+ <a class="mail" href="mailto:joydas.jjjj12@gmail.com?subject=ISHAN%20GAMES"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>joydas.jjjj12@gmail.com</a>
+</div></section>
+
+<footer><div class="w"><div class="fg">
+ <div><a class="logo" href="#home"><svg viewBox="0 0 48 48"><path d="M8 6l30 14-9 4 9 4L8 42z" fill="#ff1f2d"/></svg><span><b>ISHAN <em>GAMES</em></b></span></a><p>Android Apps &amp; Games Download Platform</p></div>
+ <div><h4>Browse</h4><a href="#featured">Featured Apps</a><a href="#apps">All Apps</a><a href="#about">About</a></div>
+ <div><h4>Contact</h4><a href="mailto:joydas.jjjj12@gmail.com">joydas.jjjj12@gmail.com</a><p>App owner: Ishan Mohonto</p></div>
+</div><div class="cp">&copy; <span id="yr"></span> ISHAN GAMES. All rights reserved.</div></div></footer>
+
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb" id="mb"></div></div>
+<button id="top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+/* ===== The three apps. File paths below are the real download paths. ===== */
+var APPS=[
+ {slug:'bangla-namota',name:'বাংলা নামতা',cat:'Education',tag:'Learning',short:'Bangla multiplication tables from 1 to 20.',
+  long:'বাংলা নামতা helps you learn multiplication tables from 1 to 20 in Bengali. Learn, remember and move ahead.',
+  feats:['Tables from 1 to 20','Bengali numerals','Simple, kid-friendly design'],
+  file:'apk/_BanglarNamota_20451985.apk',img:'images/namota.webp',kind:'Android APK',size:'31.9 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#2f8cff'},
+ {slug:'ishan-quiz-mystery',name:'ISHAN Quiz Mystery',cat:'Games',tag:'Quiz',short:'Android quiz game by Ishan Mohonto.',
+  long:'ISHAN Quiz Mystery is an Android quiz game. Download the APK and install it on your Android device.',
+  file:'apk/_ISHANQuizMystery_20452134.apk',img:'images/quiz.webp',kind:'Android APK',size:'31.7 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#a855f7'},
+ {slug:'street-dash-3d',name:'Street Dash 3D',cat:'Games',tag:'Arcade',short:'3D endless runner: dodge trains, grab coins, unlock runners.',
+  long:'Street Dash 3D is an endless runner set in a dusk city. Change lanes, jump and slide past trains and barriers, collect coins and gems, and unlock runners with special abilities.',
+  feats:['Five runners with unique abilities','Rocket Jump Shoes bought with gems','Best distance saved on your device'],
+  file:'apk/_ISHANStreetDash3D_20454155.apk',img:'images/street.webp',kind:'Android APK',size:'32.0 MB',version:'1.0',android:'Android 8.0 (API 26) or higher',g:'#ffb020'}
+];
+var $=function(s){return document.querySelector(s);},$$=function(s){return document.querySelectorAll(s);};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function ic(d,x){return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"'+(x||'')+'>'+d+'</svg>';}
+var DL='<path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/>',UP='<path d="M12 21V9m0 0l-5 5m5-5l5 5M4 3h16"/>';
+function icon(a){return '<img src="'+esc(a.img)+'" alt="'+esc(a.name)+' icon" width="384" height="384" decoding="async">';}
+function byslug(s){return APPS.filter(function(a){return a.slug===s;})[0];}
+/* file status: true = found, false = missing, undefined = not checked (opened from disk) */
+var FS={};
+function dl(a){
+ if(FS[a.file]===false)return '<div class="up">'+ic('<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>')+'<span>File not uploaded yet. Upload it to <code>'+esc(a.file)+'</code> in your site folder.</span></div>';
+ return '<a class="dl" href="'+esc(a.file)+'" download>'+ic(DL)+'Download '+(a.kind==='Android APK'?'APK':'')+'</a>';
+}
+function card(a){
+ return '<article class="ac" style="--g:'+a.g+'"><div class="ico" data-open="'+a.slug+'">'+icon(a)+'</div><div style="min-width:0;flex:1"><h3><button data-open="'+a.slug+'">'+esc(a.name)+'</button></h3><p>'+esc(a.short)+'</p><div class="m"><span class="tg">'+esc(a.tag)+'</span><span>v'+esc(a.version)+' · '+esc(a.size)+'</span></div>'+dl(a)+'</div></article>';
+}
+var cat='All',term='';
+function render(){
+ $('#featCards').innerHTML=APPS.map(card).join('');
+ var l=APPS.filter(function(a){return (cat==='All'||a.cat===cat)&&(!term||(a.name+' '+a.cat+' '+a.tag+' '+a.short).toLowerCase().indexOf(term)>-1);});
+ $('#allCards').innerHTML=l.length?l.map(card).join(''):'<div class="empty">No apps match your search. Try a different name or category.</div>';
+ $$('.chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.f===cat);});
+}
+function init(){
+ var apk=APPS.filter(function(a){return a.kind==='Android APK';}).length;
+ $('#stats').innerHTML=[[DL,APPS.length,'Apps & Games'],['<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',APPS.length,'Android APKs'],['<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',2,'Categories']].map(function(x){return '<div class="st">'+ic(x[0])+'<div><b>'+x[1]+'</b><span>'+x[2]+'</span></div></div>';}).join('');
+ $('#phoneApps').innerHTML=APPS.map(function(a){return '<div>'+icon(a)+a.name.split(' ').slice(0,2).join(' ')+'<small>'+a.cat+'</small></div>';}).join('');
+ [['#f2',1],['#f3',0],['#f4',2]].forEach(function(p){$(p[0]).innerHTML=icon(APPS[p[1]]);});
+ $('#yr').textContent=new Date().getFullYear();
+ render();
+ /* Check that each file exists on the server (http/https only). */
+ if(location.protocol.indexOf('http')===0){
+  var n=APPS.length;
+  APPS.forEach(function(a){fetch(a.file,{method:'HEAD'}).then(function(r){FS[a.file]=r.ok;}).catch(function(){FS[a.file]=false;}).then(function(){if(--n===0)render();});});
+ }
+}
+/* modal */
+var mod=$('#mod'),mb=$('#mb'),lastF=null;
+function openApp(s){
+ var a=byslug(s);if(!a)return;lastF=document.activeElement;
+ var rows='<dt>Category</dt><dd>'+esc(a.cat)+'</dd><dt>Type</dt><dd>'+esc(a.kind)+'</dd>'+'<dt>Version</dt><dd>'+esc(a.version)+'</dd><dt>Requires</dt><dd>'+esc(a.android)+'</dd><dt>File size</dt><dd>'+esc(a.size)+'</dd>'+'<dt>File path</dt><dd>'+esc(a.file)+'</dd>';
+ mb.innerHTML='<button class="x" id="mx" aria-label="Close">'+ic('<path d="M6 6l12 12M18 6L6 18"/>')+'</button><div class="mh">'+icon(a)+'<div><h2 id="mt">'+esc(a.name)+'</h2><span class="tg">'+esc(a.tag)+'</span></div></div><p>'+esc(a.long)+'</p>'+(a.feats?'<ul>'+a.feats.map(function(f){return '<li>'+esc(f)+'</li>';}).join('')+'</ul>':'')+'<dl>'+rows+'</dl><div class="mrow">'+dl(a)+'</div>';
+ mod.classList.add('open');$('#mx').focus();$('#mx').onclick=closeApp;
+}
+function closeApp(){mod.classList.remove('open');if(lastF)lastF.focus();}
+mod.addEventListener('click',function(e){if(e.target===mod)closeApp();});
+document.addEventListener('click',function(e){var o=e.target.closest('[data-open]');if(o){openApp(o.dataset.open);}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeApp();$('#dd').classList.remove('open');}});
+/* nav, filters, search */
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+$('#burger').onclick=function(){var o=$('#nav').classList.toggle('open');this.setAttribute('aria-expanded',o);};
+$$('#nav a').forEach(function(a){a.addEventListener('click',function(){$('#nav').classList.remove('open');$$('#nav a.nl').forEach(function(x){x.classList.remove('on');});if(a.classList.contains('nl'))a.classList.add('on');});});
+$('#ddBtn').onclick=function(){var o=$('#dd').classList.toggle('open');this.setAttribute('aria-expanded',o);};
+$$('.menu button').forEach(function(b){b.onclick=function(){cat=b.dataset.cat;render();$('#dd').classList.remove('open');$('#nav').classList.remove('open');go('apps');};});
+$$('.chip').forEach(function(c){c.onclick=function(){cat=c.dataset.f;render();};});
+$('#q').addEventListener('input',function(){term=this.value.toLowerCase().trim();render();});
+$('#q').addEventListener('keydown',function(e){if(e.key==='Enter'){$('#nav').classList.remove('open');go('apps');}});
+document.addEventListener('click',function(e){if(!e.target.closest('#dd'))$('#dd').classList.remove('open');});
+var T=$('#top');T.onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
+window.addEventListener('scroll',function(){T.classList.toggle('s',window.scrollY>600);},{passive:true});
+init();
+</script>
+</body>
+</html>
